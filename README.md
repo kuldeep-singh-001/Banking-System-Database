@@ -15,7 +15,7 @@ We practice:
 ## 🚀 How to Run
 1. Open **MySQL Workbench** (procedures and functions are supported).  
    > Note: SQLite does not support stored procedures or functions.   
-2. Run `schema.sql` to create tables and database.  
+2. Run `schema.sql` to create the database and tables.  
 3. Run `data.sql` to insert sample data.  
 4. Run `procedures_functions.sql` to create procedures and functions.  
 5. Test using the usage examples inside `procedures_functions.sql`.
@@ -41,4 +41,5 @@ After completing this project, you’ll be able to:
 - Define and use **user-defined functions**  
 - Pass parameters and apply conditional logic  
 - Modularize SQL code for reusability in real systems  
+
 
