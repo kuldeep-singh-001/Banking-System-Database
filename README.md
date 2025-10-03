@@ -14,12 +14,11 @@ We practice:
 
 ## 🚀 How to Run
 1. Open **MySQL Workbench** (procedures and functions are supported).  
-   > Note: SQLite does not support stored procedures or functions.  
-2. Create a schema `Banking_system`.  
-3. Run `schema.sql` to create tables.  
-4. Run `data.sql` to insert sample data.  
-5. Run `procedures_functions.sql` to create procedures and functions.  
-6. Test using the usage examples inside `procedures_functions.sql`.
+   > Note: SQLite does not support stored procedures or functions.   
+2. Run `schema.sql` to create tables and database.  
+3. Run `data.sql` to insert sample data.  
+4. Run `procedures_functions.sql` to create procedures and functions.  
+5. Test using the usage examples inside `procedures_functions.sql`.
 
 ---
 
@@ -37,8 +36,9 @@ We practice:
 ---
 
 ## ✅ Outcome
-After completing this project you’ll be able to:
+After completing this project, you’ll be able to:
 - Write and execute **stored procedures**  
 - Define and use **user-defined functions**  
 - Pass parameters and apply conditional logic  
 - Modularize SQL code for reusability in real systems  
+
